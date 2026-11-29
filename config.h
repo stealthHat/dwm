@@ -102,6 +102,9 @@ static const Key keys[] = {
 	{ 0,                            XF86XK_AudioMute,        spawn, SHCMD("wpctl set-mute @DEFAULT_SINK@ toggle; pkill -USR1 slstatus") },
 	{ 0,                            XF86XK_AudioLowerVolume, spawn, SHCMD("wpctl set-volume @DEFAULT_SINK@ 1%-; pkill -USR1 slstatus") },
 	{ 0,                            XF86XK_AudioRaiseVolume, spawn, SHCMD("wpctl set-volume -l 1.0 @DEFAULT_SINK@ 1%+; pkill -USR1 slstatus") },
+	{ 0,                            XF86XK_AudioPlay,        spawn, SHCMD("media") },
+	{ 0,                            XF86XK_AudioPrev,        spawn, SHCMD("media Previous") },
+	{ 0,                            XF86XK_AudioNext,        spawn, SHCMD("media Next") },
 };
 
 /* button definitions */
